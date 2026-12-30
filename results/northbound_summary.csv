@@ -1,0 +1,10 @@
+﻿scope,group,n_stocks,mean_pre_ratio,mean_post_ratio,mean_change_ratio
+2019-05,event_stock,5,0.03785120,0.03693957,-0.00091163
+2019-05,matched_control,1,0.03667114,0.03807266,0.00140152
+2019-08,event_stock,5,0.05730193,0.05749469,0.00019277
+2019-08,matched_control,1,0.02249235,0.02261829,0.00012594
+2019-11,event_stock,7,0.04139807,0.04095699,-0.00044108
+2019-11,matched_control,1,0.02826447,0.02832745,0.00006298
+all_batches,event_stock,17,0.04503248,0.04463943,-0.00039305
+all_batches,matched_control,3,0.02914265,0.02967280,0.00053015
+all_batches,event_minus_control_change,,,,-0.00092320
